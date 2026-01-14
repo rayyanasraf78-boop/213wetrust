@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viorens Auto Gallery | Dealer Mobil Bekas West Jakarta</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #111;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        section {
+            padding: 30px;
+            background: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #222;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px 5px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        .btn-instagram {
+            background: #E1306C;
+        }
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>VIORENS AUTO GALLERY</h1>
+    <p>Dealer Mobil Bekas Berkualitas</p>
+    <p>📍 West Jakarta</p>
+</header>
+
+<section>
+    <h2>🚗 Tentang Kami</h2>
+    <p>
+        Viorens Auto Gallery adalah showroom mobil bekas terpercaya di wilayah
+        Jakarta Barat. Kami menyediakan berbagai pilihan mobil berkualitas
+        dengan harga terjangkau mulai dari 20 juta hingga 150 juta.
+    </p>
+</section>
+
+<section>
+    <h2>📋 Menu Layanan</h2>
+    <ul>
+        <li>Jual Mobil Bekas Berkualitas</li>
+        <li>Beli Mobil Bekas</li>
+        <li>Tukar Tambah Mobil</li>
+        <li>Cash & Kredit</li>
+        <li>Bantuan Proses Kredit</li>
+        <li>Surat Lengkap & Siap Pakai</li>
+    </ul>
+</section>
+
+<section>
+    <h2>💰 Daftar Harga Mobil</h2>
+    <ul>
+        <li>Mobil harga 20 – 40 Juta</li>
+        <li>Mobil harga 40 – 60 Juta</li>
+        <li>Mobil harga 60 – 80 Juta</li>
+        <li>Mobil harga 80 – 100 Juta</li>
+        <li>Mobil harga 100 – 150 Juta</li>
+    </ul>
+</section>
+
+<section>
+    <h2>📲 Pemesanan Online</h2>
+    <p>Hubungi kami untuk info stok & harga terbaru:</p>
+
+    <!-- GANTI NOMOR WA & INSTAGRAM DI SINI -->
+    <a class="btn" href="https://wa.me/6281234567890" target="_blank">
+        WhatsApp Sekarang
+    </a>
+
+    <a class="btn btn-instagram" href="https://instagram.com/viorensautogallery" target="_blank">
+        Instagram
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Viorens Auto Gallery | West Jakarta</p>
+</footer>
+
+</body>
+</html>
